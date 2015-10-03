@@ -12,7 +12,8 @@ Building Linux kernel
     make ARCH=arm versatile_defconfig   
     make ARCH=arm menuconfig   
        Enable "Use the ARM EABI to compile the kernel"  
-       Disable "Enable loadable module support"   
+       Disable "Enable loadable module support"    
+    make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- all  
 
 Generating Flash Image
    * Copy u-boot.bin, rootfs.img.gz, zImage into one folder  to avoid providing complete & different paths

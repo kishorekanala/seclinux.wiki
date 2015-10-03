@@ -20,7 +20,8 @@ Building Busybox
     make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- defconfig     
     make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- menuconfig   
        Enable "Build BusyBox as a static binary (no shared libs)"    
-     
+   make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- install       
+
     mkdir dev proc sys    
     mkdir etc   
     mkdir etc/init.d   
@@ -30,7 +31,11 @@ Building Busybox
       mount -t sysfs none /sys   
       echo /sbin/mdev > /proc/sys/kernel/hotplug   
      /sbin/mdev -s   
- 
+     
+cd _install    
+find . | cpio -o --format=newc > ../rootfs.img    
+cd ..    
+gzip -c rootfs.img > rootfs.img.gz   
 
 Generating Flash Image
    * Copy u-boot.bin, rootfs.img.gz, zImage into one folder  to avoid providing complete & different paths

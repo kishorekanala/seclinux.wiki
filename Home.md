@@ -15,6 +15,23 @@ Building Linux kernel
        Disable "Enable loadable module support"    
     make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- all  
 
+Building Busybox    
+    seclinux/busybox-1.23.2       
+    make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- defconfig     
+    make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- menuconfig   
+       Enable "Build BusyBox as a static binary (no shared libs)"    
+     
+    mkdir dev proc sys    
+    mkdir etc   
+    mkdir etc/init.d   
+    vi etc/init.d/rcS   
+      #!bin/sh   
+      mount -t proc none /proc   
+      mount -t sysfs none /sys   
+      echo /sbin/mdev > /proc/sys/kernel/hotplug   
+     /sbin/mdev -s   
+ 
+
 Generating Flash Image
    * Copy u-boot.bin, rootfs.img.gz, zImage into one folder  to avoid providing complete & different paths
    * Execute createflashimg.sh script

@@ -32,6 +32,7 @@ Building Busybox
       mount -t sysfs none /sys   
       echo /sbin/mdev > /proc/sys/kernel/hotplug   
      /sbin/mdev -s   
+    chmod +x /etc/init.d/rcS
      
 cd _install    
 find . | cpio -o --format=newc > ../rootfs.img    

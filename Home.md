@@ -21,7 +21,8 @@ Building Busybox
     make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- menuconfig   
        Enable "Build BusyBox as a static binary (no shared libs)"    
    make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- install       
-
+   
+   cd _install 
     mkdir dev proc sys    
     mkdir etc   
     mkdir etc/init.d   

@@ -45,3 +45,5 @@ Generating Flash Image
 
 Starting QEMU
      qemu-system-arm -M versatilepb -m 128M -kernel zImage -initrd rootfs.img.gz -append "root=/dev/ram mem=128M rdinit=/sbin/init" -serial stdio
+        OR    
+     qemu-system-arm -M versatilepb -m 128M -kernel flash.bin -serial stdio

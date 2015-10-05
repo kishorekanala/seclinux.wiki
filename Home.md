@@ -26,12 +26,14 @@ Building Busybox
     mkdir dev proc sys    
     mkdir etc   
     mkdir etc/init.d   
-    vi etc/init.d/rcS   
+    vi etc/init.d/rcS
+      copy the following contents into /etc/init.d/rcS file and save   
       #!bin/sh   
       mount -t proc none /proc   
       mount -t sysfs none /sys   
       echo /sbin/mdev > /proc/sys/kernel/hotplug   
-     /sbin/mdev -s   
+      /sbin/mdev -s   
+   
     chmod +x /etc/init.d/rcS
      
 cd _install    

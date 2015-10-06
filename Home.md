@@ -1,5 +1,7 @@
 Welcome to the seclinux wiki!
 
+This is tried on Ubuntu 14.04 (Trusty)
+
 Building U-Boot  
     seclinux/u-boot-2010.09  
     make CROSS_COMPILE=arm-none-eabi- distclean  

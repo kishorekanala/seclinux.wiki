@@ -45,6 +45,13 @@ Generating Flash Image
    * Copy u-boot.bin, rootfs.img.gz, zImage into one folder  to avoid providing complete & different paths
    * Execute createflashimg.sh script
 
+
+Building QEMU    
+   seclinux/qemu-2.4.0.1
+   ./configure --prefix=/opt/qemu
+   make
+   sudo make install
+
 Starting QEMU
      qemu-system-arm -M versatilepb -m 128M -kernel zImage -initrd rootfs.img.gz -append "root=/dev/ram mem=128M rdinit=/sbin/init" -serial stdio
         OR    

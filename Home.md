@@ -47,10 +47,10 @@ Generating Flash Image
 
 
 Building QEMU    
-   seclinux/qemu-2.4.0.1
-   ./configure --prefix=/opt/qemu
-   make
-   sudo make install
+   seclinux/qemu-2.4.0.1    
+   ./configure --prefix=/opt/qemu     
+   make    
+   sudo make install    
 
 Starting QEMU
      qemu-system-arm -M versatilepb -m 128M -kernel zImage -initrd rootfs.img.gz -append "root=/dev/ram mem=128M rdinit=/sbin/init" -serial stdio

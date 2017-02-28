@@ -5,7 +5,9 @@ This is tried on Ubuntu 14.04 (Trusty)
 Building U-Boot  
     seclinux/u-boot-2010.09  
     make CROSS_COMPILE=arm-none-eabi- distclean  
-    make CROSS_COMPILE=arm-none-eabi- versatilepb_config  
+    make CROSS_COMPILE=arm-none-eabi- versatilepb_config 
+        OR
+    make CROSS_COMPILE=arm-none-eabi- vexpress_ca9x4_defconfig 
     make CROSS_COMPILE=arm-none-eabi- all  
     Generates u-boot.bin  
 

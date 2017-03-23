@@ -60,3 +60,5 @@ Starting QEMU
      qemu-system-arm -M versatilepb -m 128M -kernel zImage -initrd rootfs.img.gz -append "root=/dev/ram mem=128M rdinit=/sbin/init" -serial stdio   
         OR    
      qemu-system-arm -M versatilepb -m 128M -kernel flash.bin -serial stdio
+
+https://learningfromyoublog.wordpress.com/2016/04/05/131/
